@@ -1,0 +1,108 @@
+city_id,city,country,region,latitude,longitude
+1,Stockholm,Sverige,Europa,59.33,18.07
+2,Göteborg,Sverige,Europa,57.71,11.97
+3,Oslo,Norge,Europa,59.91,10.75
+4,Köpenhamn,Danmark,Europa,55.68,12.57
+5,Helsingfors,Finland,Europa,60.17,24.94
+6,Reykjavik,Island,Europa,64.15,-21.94
+7,Tallinn,Estland,Europa,59.44,24.75
+8,Riga,Lettland,Europa,56.95,24.11
+9,London,Storbritannien,Europa,51.51,-0.13
+10,Edinburgh,Storbritannien,Europa,55.95,-3.19
+11,Dublin,Irland,Europa,53.35,-6.26
+12,Paris,Frankrike,Europa,48.86,2.35
+13,Nice,Frankrike,Europa,43.70,7.27
+14,Amsterdam,Nederländerna,Europa,52.37,4.90
+15,Bryssel,Belgien,Europa,50.85,4.35
+16,Luxemburg,Luxemburg,Europa,49.61,6.13
+17,Berlin,Tyskland,Europa,52.52,13.40
+18,München,Tyskland,Europa,48.14,11.58
+19,Düsseldorf,Tyskland,Europa,51.23,6.77
+20,Wien,Österrike,Europa,48.21,16.37
+21,Zürich,Schweiz,Europa,47.38,8.54
+22,Prag,Tjeckien,Europa,50.08,14.44
+23,Budapest,Ungern,Europa,47.50,19.04
+24,Kraków,Polen,Europa,50.06,19.94
+25,Rom,Italien,Europa,41.90,12.50
+26,Milano,Italien,Europa,45.46,9.19
+27,Venedig,Italien,Europa,45.44,12.32
+28,Florens,Italien,Europa,43.77,11.26
+29,Neapel,Italien,Europa,40.85,14.27
+30,Palermo,Italien,Europa,38.12,13.36
+31,Madrid,Spanien,Europa,40.42,-3.70
+32,Barcelona,Spanien,Europa,41.39,2.17
+33,Valencia,Spanien,Europa,39.47,-0.38
+34,Sevilla,Spanien,Europa,37.39,-5.98
+35,Málaga,Spanien,Europa,36.72,-4.42
+36,Palma de Mallorca,Spanien,Europa,39.57,2.65
+37,Las Palmas (Gran Canaria),Spanien,Afrika,28.12,-15.44
+38,Santa Cruz de Tenerife,Spanien,Afrika,28.46,-16.25
+39,Lissabon,Portugal,Europa,38.72,-9.14
+40,Porto,Portugal,Europa,41.15,-8.61
+41,Funchal (Madeira),Portugal,Afrika,32.65,-16.91
+42,Aten,Grekland,Europa,37.98,23.73
+43,Thessaloniki,Grekland,Europa,40.64,22.94
+44,Heraklion (Kreta),Grekland,Europa,35.34,25.13
+45,Rhodos,Grekland,Europa,36.43,28.22
+46,Santorini (Fira),Grekland,Europa,36.42,25.43
+47,Split,Kroatien,Europa,43.51,16.44
+48,Dubrovnik,Kroatien,Europa,42.65,18.09
+49,Valletta,Malta,Europa,35.90,14.51
+50,Larnaca,Cypern,Asien,34.92,33.63
+51,Istanbul,Turkiet,Europa,41.01,28.98
+52,Antalya,Turkiet,Asien,36.90,30.71
+53,Marrakech,Marocko,Afrika,31.63,-7.99
+54,Kairo,Egypten,Afrika,30.04,31.24
+55,Hurghada,Egypten,Afrika,27.26,33.81
+56,Kapstaden,Sydafrika,Afrika,-33.92,18.42
+57,Nairobi,Kenya,Afrika,-1.29,36.82
+58,Zanzibar (Stone Town),Tanzania,Afrika,-6.16,39.19
+59,Port Louis,Mauritius,Afrika,-20.16,57.50
+60,Dubai,Förenade Arabemiraten,Asien,25.20,55.27
+61,Abu Dhabi,Förenade Arabemiraten,Asien,24.45,54.38
+62,Doha,Qatar,Asien,25.29,51.53
+63,Bangkok,Thailand,Asien,13.76,100.50
+64,Phuket,Thailand,Asien,7.88,98.39
+65,Chiang Mai,Thailand,Asien,18.79,98.98
+66,Denpasar (Bali),Indonesien,Asien,-8.65,115.22
+67,Singapore,Singapore,Asien,1.35,103.82
+68,Kuala Lumpur,Malaysia,Asien,3.14,101.69
+69,Hanoi,Vietnam,Asien,21.03,105.85
+70,Ho Chi Minh-staden,Vietnam,Asien,10.82,106.63
+71,Tokyo,Japan,Asien,35.68,139.69
+72,Kyoto,Japan,Asien,35.01,135.77
+73,Seoul,Sydkorea,Asien,37.57,126.98
+74,Hongkong,Kina,Asien,22.32,114.17
+75,Peking,Kina,Asien,39.90,116.41
+76,Shanghai,Kina,Asien,31.23,121.47
+77,Manila,Filippinerna,Asien,14.60,120.98
+78,Colombo,Sri Lanka,Asien,6.93,79.86
+79,Malé,Maldiverna,Asien,4.18,73.51
+80,Panaji (Goa),Indien,Asien,15.50,73.83
+81,Mumbai,Indien,Asien,19.08,72.88
+82,Kathmandu,Nepal,Asien,27.72,85.32
+83,Sydney,Australien,Oceanien,-33.87,151.21
+84,Melbourne,Australien,Oceanien,-37.81,144.96
+85,Brisbane,Australien,Oceanien,-27.47,153.03
+86,Perth,Australien,Oceanien,-31.95,115.86
+87,Auckland,Nya Zeeland,Oceanien,-36.85,174.76
+88,Queenstown,Nya Zeeland,Oceanien,-45.03,168.66
+89,New York,USA,Nordamerika,40.71,-74.01
+90,Miami,USA,Nordamerika,25.76,-80.19
+91,Los Angeles,USA,Nordamerika,34.05,-118.24
+92,San Francisco,USA,Nordamerika,37.77,-122.42
+93,Las Vegas,USA,Nordamerika,36.17,-115.14
+94,Honolulu,USA,Oceanien,21.31,-157.86
+95,Chicago,USA,Nordamerika,41.88,-87.63
+96,Toronto,Kanada,Nordamerika,43.65,-79.38
+97,Vancouver,Kanada,Nordamerika,49.28,-123.12
+98,Cancún,Mexiko,Nordamerika,21.16,-86.85
+99,Mexico City,Mexiko,Nordamerika,19.43,-99.13
+100,Havanna,Kuba,Nordamerika,23.11,-82.37
+101,Punta Cana,Dominikanska republiken,Nordamerika,18.58,-68.40
+102,Rio de Janeiro,Brasilien,Sydamerika,-22.91,-43.17
+103,Buenos Aires,Argentina,Sydamerika,-34.60,-58.38
+104,Lima,Peru,Sydamerika,-12.05,-77.04
+105,Cusco,Peru,Sydamerika,-13.53,-71.97
+106,Santiago,Chile,Sydamerika,-33.45,-70.67
+107,Cartagena,Colombia,Sydamerika,10.39,-75.48
