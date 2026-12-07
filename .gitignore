@@ -1,4 +1,4 @@
-# Stora datafiler skapas av skripten och laddas inte upp
+# Large data files are created by the scripts and are not uploaded
 data/raw/
 data/*.parquet
 data/daily_weather*.csv
@@ -10,9 +10,9 @@ __pycache__/
 .venv/
 venv/
 
-# Power BI-filer kan vara stora; ladda upp skärmdumpar i images/ i stället
+# Power BI files can be large; upload screenshots to images/ instead
 *.pbix
 
-# Övrigt
+# Other
 .DS_Store
 Thumbs.db
