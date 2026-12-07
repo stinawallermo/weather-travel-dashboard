@@ -40,7 +40,7 @@ all_weather = []
 
 for index, row in batch_cities.iterrows():
     print("fetching:", row["city"])
-    weather = fetch_weather(row["latitude"], row["longitude"], "2024-01-01", "2024-12-31")
+    weather = fetch_weather(row["latitude"], row["longitude"], START_DATE, END_DATE)
 
     if weather is None:
         print("Stopping. Saving the cities fetched so far.")
@@ -54,5 +54,5 @@ result = pd.concat(all_weather)
 print("Number of rows:", len(result))
 
 result.to_csv(f"data/daily_weather_batch{BATCH}.csv", index=False)
-print("Saved to data/daily_weather.csv")
+print(f"Saved to data/daily_weather_batch{BATCH}.csv")
 
