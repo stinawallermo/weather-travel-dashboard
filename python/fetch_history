@@ -1,0 +1,58 @@
+import time
+import requests
+import pandas as pd
+
+BATCH = 1            # change to 2, 3 and 4 on the following days
+BATCH_SIZE = 27
+START_DATE = "2016-01-01"
+END_DATE = "2025-12-31"
+
+def fetch_weather(latitude, longitude, start_date, end_date):
+    url = "https://archive-api.open-meteo.com/v1/archive"
+    params = {
+        "latitude": latitude,
+        "longitude": longitude,
+        "start_date": start_date,
+        "end_date" : end_date,
+        "daily": "temperature_2m_max,temperature_2m_min,precipitation_sum,sunshine_duration",
+        "timezone" : "auto",
+    }
+    response = requests.get(url, params=params)
+    data = response.json()
+
+    if "daily" not in data:
+        print("Error from the API:", data)
+        return None
+    
+    df = pd.DataFrame(data["daily"])
+    df["sunshine_hours"] = df["sunshine_duration"]/3600
+    
+    return df
+
+cities = pd.read_csv("data/cities.csv") 
+
+start = (BATCH - 1) * BATCH_SIZE
+end = start + BATCH_SIZE
+batch_cities = cities.iloc[start:end]
+print("Batch", BATCH, "-", len(batch_cities), "cities")
+
+all_weather = []
+
+for index, row in batch_cities.iterrows():
+    print("fetching:", row["city"])
+    weather = fetch_weather(row["latitude"], row["longitude"], "2024-01-01", "2024-12-31")
+
+    if weather is None:
+        print("Stopping. Saving the cities fetched so far.")
+        break
+
+    weather["city_id"] = row ["city_id"]
+    all_weather.append(weather)
+    time.sleep(200)
+
+result = pd.concat(all_weather)
+print("Number of rows:", len(result))
+
+result.to_csv(f"data/daily_weather_batch{BATCH}.csv", index=False)
+print("Saved to data/daily_weather.csv")
+
