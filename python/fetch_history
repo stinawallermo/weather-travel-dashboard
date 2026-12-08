@@ -17,7 +17,7 @@ def fetch_weather(latitude, longitude, start_date, end_date):
         "daily": "temperature_2m_max,temperature_2m_min,precipitation_sum,sunshine_duration",
         "timezone" : "auto",
     }
-    response = requests.get(url, params=params)
+    response = requests.get(url, params=params, timeout=60)
     data = response.json()
 
     if "daily" not in data:
@@ -49,6 +49,10 @@ for index, row in batch_cities.iterrows():
     weather["city_id"] = row ["city_id"]
     all_weather.append(weather)
     time.sleep(200)
+    
+if not all_weather:
+    print("No data fetched. Nothing to save.")
+    exit()
 
 result = pd.concat(all_weather)
 print("Number of rows:", len(result))

@@ -9,4 +9,4 @@ WITH (
 	CODEPAGE = '65001'
 );
 
-SELECT *FROM citites;
+SELECT *FROM cities;
